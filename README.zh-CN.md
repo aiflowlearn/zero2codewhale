@@ -98,4 +98,8 @@ CodeWhale 以前叫 DeepSeek-TUI。本仓库保留历史学习材料，同时统
 
 ---
 
-由 [AIFlowLearn](https://github.com/aiflowlearn) 为想系统掌握 AI 编程工作流的学习者制作。查看全部 7 个相关仓库：[awesome-claude-code](https://github.com/aiflowlearn/awesome-claude-code), [zero2codewhale](https://github.com/aiflowlearn/zero2codewhale), [9router-starter-kit](https://github.com/aiflowlearn/9router-starter-kit), [ai-coding-projects](https://github.com/aiflowlearn/ai-coding-projects), [ai-agent-skillpack](https://github.com/aiflowlearn/ai-agent-skillpack), [geo-llm-brand-playbook](https://github.com/aiflowlearn/geo-llm-brand-playbook), [codewhale-examples](https://github.com/aiflowlearn/codewhale-examples)。
+*Sponsored by [AIFlowLearn](https://aiflowlearn.net) — AI-native learning platform*
+
+**[AIFlowLearn / AI智流学社](https://aiflowlearn.net)** — Browser-based AI coding practice environments, interactive courses, and skill packs.
+
+[Zero2Claude](https://zero2claude.aiflowlearn.net/) | [Zero2Codex](https://zero2codex.aiflowlearn.net/) | [All Skill Packs](https://aiflowlearn.net/skillpacks)
